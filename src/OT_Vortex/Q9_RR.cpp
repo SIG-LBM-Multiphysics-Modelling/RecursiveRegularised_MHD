@@ -263,7 +263,7 @@ double axx_2 = 0., ayy_2 = 0., axy_2 = 0.;
             const double axxxx_4 = 4.*U*axxx_3 - 6.*U2*axx_2;
             const double axxxy_4 = 3.*U*axxy_3 + V*axxx_3 - 3.*U2*axy_2 - 3.*U*V*axx_2;
             const double axyyy_4 = U*ayyy_3 + 3.*V*axyy_3 - 3.*U*V*ayy_2 - 3.*V2*axy_2;
-            const double ayyyy_4 = 4.*U*ayyy_3 - 6.*V2*ayy_2;
+            const double ayyyy_4 = 4.*Vayyy_3 - 6.*V2*ayy_2;
             const double axxyy_4 = 2.*U*axyy_3 + 2.*V*axxy_3 - U2*ayy_2 - V2*axx_2 - 4.*U*V*axy_2;
 
       // --- Now loop over directions: build fneq,reg up to 4 and collide+stream
